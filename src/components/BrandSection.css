@@ -1,0 +1,68 @@
+.brand-section {
+  padding: 0;
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  overflow: hidden;
+  position: relative;
+}
+
+.brand-full {
+  position: relative;
+  padding: 80px 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.brand-left {
+  flex: 1;
+}
+
+.brand-wordmark-large {
+  font-size: clamp(60px, 10vw, 140px);
+  font-weight: 900;
+  letter-spacing: -5px;
+  line-height: 0.9;
+  margin-bottom: 28px;
+}
+.bwl-tab {
+  color: rgba(255, 255, 255, 0.08);
+  display: block;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.15);
+}
+.bwl-on {
+  color: var(--blue);
+  display: block;
+  -webkit-text-stroke: 0;
+}
+
+.brand-right {
+  flex-shrink: 0;
+  max-width: 420px;
+}
+.brand-right p {
+  font-size: 19px;
+  color: var(--gray1);
+  line-height: 1.75;
+  margin-bottom: 32px;
+}
+.brand-right p strong {
+  color: #fff;
+  font-weight: 700;
+}
+.brand-right-meta {
+  font-size: 14px !important;
+  color: var(--gray2) !important;
+  line-height: 1.7 !important;
+  margin-bottom: 0 !important;
+}
+
+@media (max-width: 900px) {
+  .brand-full {
+    flex-direction: column;
+    padding: 80px 24px;
+  }
+}

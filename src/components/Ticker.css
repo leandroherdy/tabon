@@ -1,0 +1,33 @@
+#statement {
+  padding: 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--bg2);
+  overflow: hidden;
+  position: relative;
+}
+
+.statement-ticker {
+  display: flex;
+  align-items: center;
+  padding: 20px 0;
+  white-space: nowrap;
+  animation: ticker 30s linear infinite;
+  width: max-content;
+}
+
+.ticker-item {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gray2);
+  padding: 0 32px;
+}
+.ticker-item.accent {
+  color: var(--blue);
+}
+.ticker-sep {
+  color: var(--border2);
+  font-size: 18px;
+}
